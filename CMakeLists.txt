@@ -20,7 +20,7 @@ if ("${CMAKE_CXX_STANDARD}" STREQUAL "")
 endif ()
 
 if ("${OPT_QT_MAJOR_VERSION}" STREQUAL "")
-    set (OPT_QT_MAJOR_VERSION 5)
+    set (OPT_QT_MAJOR_VERSION 6)
 endif ()
 
 find_package(LibComms REQUIRED NO_MODULE)
