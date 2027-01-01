@@ -8,7 +8,7 @@ on:
       - '**'
 
 env:
-  COMMS_TAG: v5.6
+  COMMS_TAG: v6.0
   CC_TOOLS_QT_TAG: v6.1
   CC_MQTT5_GENERATED_TAG: v3.1
   CC_MQTT5_LIBS_TAG: v1.0.10
